@@ -1,0 +1,1644 @@
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test cpol0_cpha0_test...
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 cpol0_cpha0_test            -     @469
+  envh                       apb_spi_env                 -     @486
+    apb_agent_top            apb_agent_top               -     @613
+      apb_agth[0]            apb_agent                   -     @634
+        drvh                 apb_driver                  -     @787
+          rsp_port           uvm_analysis_port           -     @804
+          seq_item_port      uvm_seq_item_pull_port      -     @795
+        monh                 apb_monitor                 -     @647
+          apb_port           uvm_analysis_port           -     @655
+        seqrh                apb_sequencer               -     @664
+          rsp_export         uvm_analysis_export         -     @672
+          seq_item_export    uvm_seq_item_pull_imp       -     @778
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+    sb[0]                    scoreboard                  -     @499
+      fifo_apbh              uvm_tlm_analysis_fifo #(T)  -     @507
+        analysis_export      uvm_analysis_imp            -     @551
+        get_ap               uvm_analysis_port           -     @542
+        get_peek_export      uvm_get_peek_imp            -     @524
+        put_ap               uvm_analysis_port           -     @533
+        put_export           uvm_put_imp                 -     @515
+      fifo_spih              uvm_tlm_analysis_fifo #(T)  -     @560
+        analysis_export      uvm_analysis_imp            -     @604
+        get_ap               uvm_analysis_port           -     @595
+        get_peek_export      uvm_get_peek_imp            -     @577
+        put_ap               uvm_analysis_port           -     @586
+        put_export           uvm_put_imp                 -     @568
+    spi_agent_top            spi_agent_top               -     @621
+      spi_agth[0]            spi_agent                   -     @825
+        drvh                 spi_driver                  -     @978
+          rsp_port           uvm_analysis_port           -     @995
+          seq_item_port      uvm_seq_item_pull_port      -     @986
+        monh                 spi_monitor                 -     @838
+          spi_port           uvm_analysis_port           -     @846
+        seqrh                spi_sequencer               -     @855
+          rsp_export         uvm_analysis_export         -     @863
+          seq_item_export    uvm_seq_item_pull_imp       -     @969
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+--------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1038
+  begin_time                   time       64    30000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq00lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq00lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b0
+  pwdata                       integral   8     'b10001
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1011
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b10001
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1090
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b10001
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1095
+  begin_time                   time       64    110000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq00lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq00lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b1
+  pwdata                       integral   8     'b0
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1099
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1103
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1107
+  begin_time                   time       64    190000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq00lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq00lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b10
+  pwdata                       integral   8     'b1
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1111
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1115
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1119
+  begin_time                   time       64    270000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq00lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq00lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b110111
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1123
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1127
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../SPI_agent/spi_driver.sv(76) @ 970000: uvm_test_top.envh.spi_agent_top.spi_agth[0].drvh [spi_driver] data collected from spi driver
+ ---------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+---------------------------------------------------------------------------------------------------------
+req                            spi_trans  -     @1132
+  begin_time                   time       64    350000
+  depth                        int        32    'd2
+  parent sequence (name)       string     7     miso_sq
+  parent sequence (full name)  string     57    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh.miso_sq
+  sequencer                    string     49    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh
+  sclk                         integral   1     'b0
+  ss                           integral   1     'b0
+  mosi                         integral   8     'b0
+  miso                         integral   8     'b11
+---------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../SPI_agent/spi_monitor.sv(78) @ 1010000: uvm_test_top.envh.spi_agent_top.spi_agth[0].monh [spi_monitor] data collected from spi monitor
+ -----------------------------------
+Name    Type       Size  Value
+-----------------------------------
+trans   spi_trans  -     @1017
+  sclk  integral   1     'b0
+  ss    integral   1     'b0
+  mosi  integral   8     'b10011011
+  miso  integral   8     'b11
+-----------------------------------
+
+UVM_ERROR ../tb/scoreboard.sv(82) @ 1010000: uvm_test_top.envh.sb[0] [SCOREBOARD_APB] This pwdata and mosi are NOT matched: pwdata=0x37, mosi=0x9b
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1147
+  begin_time                   time       64    1970000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     read_seq
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.read_seq
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b0
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b100101
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1137
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b11
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+---------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2030000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1151
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b11
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+---------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2030000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 2030000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   22
+UVM_WARNING :    0
+UVM_ERROR :    1
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD_APB]     1
+[SCOREBOARD_SPI]     2
+[TEST_DONE]     1
+[UVMTOP]     1
+[apb_driver]     5
+[apb_monitor]    10
+[spi_driver]     1
+[spi_monitor]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              2030000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 2030000 ps
+CPU Time:      0.260 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 17:45:31 2026
+urg -dir mem_cov1.vdb -format both -report urgReport1
+Note: Bumping stack limit from 8192 to unlimited Kbytes.
+URG Version X-2025.06                     Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Note-[URG-RDG] Report directory generated
+  Report written to directory urgReport1
+
+./simv -a vcs.log +fsdbfile+wave2.fsdb -cm_dir ./mem_cov2 +ntb_random_seed_automatic +UVM_TESTNAME=cpol0_cpha1_test
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 16 17:45 2026
+NOTE: automatic random seed used: 3151551528
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test cpol0_cpha1_test...
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 cpol0_cpha1_test            -     @469
+  envh                       apb_spi_env                 -     @486
+    apb_agent_top            apb_agent_top               -     @613
+      apb_agth[0]            apb_agent                   -     @634
+        drvh                 apb_driver                  -     @787
+          rsp_port           uvm_analysis_port           -     @804
+          seq_item_port      uvm_seq_item_pull_port      -     @795
+        monh                 apb_monitor                 -     @647
+          apb_port           uvm_analysis_port           -     @655
+        seqrh                apb_sequencer               -     @664
+          rsp_export         uvm_analysis_export         -     @672
+          seq_item_export    uvm_seq_item_pull_imp       -     @778
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+    sb[0]                    scoreboard                  -     @499
+      fifo_apbh              uvm_tlm_analysis_fifo #(T)  -     @507
+        analysis_export      uvm_analysis_imp            -     @551
+        get_ap               uvm_analysis_port           -     @542
+        get_peek_export      uvm_get_peek_imp            -     @524
+        put_ap               uvm_analysis_port           -     @533
+        put_export           uvm_put_imp                 -     @515
+      fifo_spih              uvm_tlm_analysis_fifo #(T)  -     @560
+        analysis_export      uvm_analysis_imp            -     @604
+        get_ap               uvm_analysis_port           -     @595
+        get_peek_export      uvm_get_peek_imp            -     @577
+        put_ap               uvm_analysis_port           -     @586
+        put_export           uvm_put_imp                 -     @568
+    spi_agent_top            spi_agent_top               -     @621
+      spi_agth[0]            spi_agent                   -     @825
+        drvh                 spi_driver                  -     @978
+          rsp_port           uvm_analysis_port           -     @995
+          seq_item_port      uvm_seq_item_pull_port      -     @986
+        monh                 spi_monitor                 -     @838
+          spi_port           uvm_analysis_port           -     @846
+        seqrh                spi_sequencer               -     @855
+          rsp_export         uvm_analysis_export         -     @863
+          seq_item_export    uvm_seq_item_pull_imp       -     @969
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+--------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1038
+  begin_time                   time       64    30000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq01lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq01lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b0
+  pwdata                       integral   8     'b10101
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1011
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b10101
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1090
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b10101
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1095
+  begin_time                   time       64    110000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq01lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq01lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b1
+  pwdata                       integral   8     'b0
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1099
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1103
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1107
+  begin_time                   time       64    190000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq01lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq01lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b10
+  pwdata                       integral   8     'b1
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1111
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1115
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1119
+  begin_time                   time       64    270000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq01lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq01lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b110111
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1123
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1127
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../SPI_agent/spi_driver.sv(76) @ 1010000: uvm_test_top.envh.spi_agent_top.spi_agth[0].drvh [spi_driver] data collected from spi driver
+ ---------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+---------------------------------------------------------------------------------------------------------
+req                            spi_trans  -     @1132
+  begin_time                   time       64    350000
+  depth                        int        32    'd2
+  parent sequence (name)       string     7     miso_sq
+  parent sequence (full name)  string     57    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh.miso_sq
+  sequencer                    string     49    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh
+  sclk                         integral   1     'b0
+  ss                           integral   1     'b0
+  mosi                         integral   8     'b0
+  miso                         integral   8     'b110100
+---------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../SPI_agent/spi_monitor.sv(78) @ 1050000: uvm_test_top.envh.spi_agent_top.spi_agth[0].monh [spi_monitor] data collected from spi monitor
+ ---------------------------------
+Name    Type       Size  Value
+---------------------------------
+trans   spi_trans  -     @1017
+  sclk  integral   1     'b0
+  ss    integral   1     'b0
+  mosi  integral   8     'b110111
+  miso  integral   8     'b110100
+---------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(80) @ 1050000: uvm_test_top.envh.sb[0] [SCOREBOARD_APB] This pwdata and mosi are matched
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1147
+  begin_time                   time       64    2010000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     read_seq
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.read_seq
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b0
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b1011
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1137
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b110100
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+------------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2070000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1151
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b110100
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+------------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2070000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 2070000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   23
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD_APB]     1
+[SCOREBOARD_SPI]     2
+[TEST_DONE]     1
+[UVMTOP]     1
+[apb_driver]     5
+[apb_monitor]    10
+[spi_driver]     1
+[spi_monitor]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              2070000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 2070000 ps
+CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 17:45:32 2026
+urg -dir mem_cov2.vdb -format both -report urgReport2
+Note: Bumping stack limit from 8192 to unlimited Kbytes.
+URG Version X-2025.06                     Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Note-[URG-RDG] Report directory generated
+  Report written to directory urgReport2
+
+./simv -a vcs.log +fsdbfile+wave3.fsdb -cm_dir ./mem_cov3 +ntb_random_seed_automatic +UVM_TESTNAME=cpol1_cpha0_test
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 16 17:45 2026
+NOTE: automatic random seed used: 776858383
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test cpol1_cpha0_test...
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 cpol1_cpha0_test            -     @469
+  envh                       apb_spi_env                 -     @486
+    apb_agent_top            apb_agent_top               -     @613
+      apb_agth[0]            apb_agent                   -     @634
+        drvh                 apb_driver                  -     @787
+          rsp_port           uvm_analysis_port           -     @804
+          seq_item_port      uvm_seq_item_pull_port      -     @795
+        monh                 apb_monitor                 -     @647
+          apb_port           uvm_analysis_port           -     @655
+        seqrh                apb_sequencer               -     @664
+          rsp_export         uvm_analysis_export         -     @672
+          seq_item_export    uvm_seq_item_pull_imp       -     @778
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+    sb[0]                    scoreboard                  -     @499
+      fifo_apbh              uvm_tlm_analysis_fifo #(T)  -     @507
+        analysis_export      uvm_analysis_imp            -     @551
+        get_ap               uvm_analysis_port           -     @542
+        get_peek_export      uvm_get_peek_imp            -     @524
+        put_ap               uvm_analysis_port           -     @533
+        put_export           uvm_put_imp                 -     @515
+      fifo_spih              uvm_tlm_analysis_fifo #(T)  -     @560
+        analysis_export      uvm_analysis_imp            -     @604
+        get_ap               uvm_analysis_port           -     @595
+        get_peek_export      uvm_get_peek_imp            -     @577
+        put_ap               uvm_analysis_port           -     @586
+        put_export           uvm_put_imp                 -     @568
+    spi_agent_top            spi_agent_top               -     @621
+      spi_agth[0]            spi_agent                   -     @825
+        drvh                 spi_driver                  -     @978
+          rsp_port           uvm_analysis_port           -     @995
+          seq_item_port      uvm_seq_item_pull_port      -     @986
+        monh                 spi_monitor                 -     @838
+          spi_port           uvm_analysis_port           -     @846
+        seqrh                spi_sequencer               -     @855
+          rsp_export         uvm_analysis_export         -     @863
+          seq_item_export    uvm_seq_item_pull_imp       -     @969
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+--------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1038
+  begin_time                   time       64    30000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq10lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq10lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b0
+  pwdata                       integral   8     'b11001
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1011
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b11001
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1090
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b11001
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1095
+  begin_time                   time       64    110000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq10lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq10lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b1
+  pwdata                       integral   8     'b0
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1099
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1103
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1107
+  begin_time                   time       64    190000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq10lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq10lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b10
+  pwdata                       integral   8     'b1
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1111
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1115
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1119
+  begin_time                   time       64    270000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq10lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq10lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b110111
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1123
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1127
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../SPI_agent/spi_driver.sv(76) @ 970000: uvm_test_top.envh.spi_agent_top.spi_agth[0].drvh [spi_driver] data collected from spi driver
+ ---------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+---------------------------------------------------------------------------------------------------------
+req                            spi_trans  -     @1132
+  begin_time                   time       64    350000
+  depth                        int        32    'd2
+  parent sequence (name)       string     7     miso_sq
+  parent sequence (full name)  string     57    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh.miso_sq
+  sequencer                    string     49    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh
+  sclk                         integral   1     'b0
+  ss                           integral   1     'b0
+  mosi                         integral   8     'b0
+  miso                         integral   8     'b110000
+---------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../SPI_agent/spi_monitor.sv(78) @ 1010000: uvm_test_top.envh.spi_agent_top.spi_agth[0].monh [spi_monitor] data collected from spi monitor
+ -----------------------------------
+Name    Type       Size  Value
+-----------------------------------
+trans   spi_trans  -     @1017
+  sclk  integral   1     'b0
+  ss    integral   1     'b0
+  mosi  integral   8     'b10011011
+  miso  integral   8     'b110000
+-----------------------------------
+
+UVM_ERROR ../tb/scoreboard.sv(82) @ 1010000: uvm_test_top.envh.sb[0] [SCOREBOARD_APB] This pwdata and mosi are NOT matched: pwdata=0x37, mosi=0x9b
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1147
+  begin_time                   time       64    1970000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     read_seq
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.read_seq
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b0
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b10001000
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1137
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b110000
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+------------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2030000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2030000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1151
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b110000
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+------------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2030000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 2030000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   22
+UVM_WARNING :    0
+UVM_ERROR :    1
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD_APB]     1
+[SCOREBOARD_SPI]     2
+[TEST_DONE]     1
+[UVMTOP]     1
+[apb_driver]     5
+[apb_monitor]    10
+[spi_driver]     1
+[spi_monitor]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              2030000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 2030000 ps
+CPU Time:      0.240 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 17:45:32 2026
+urg -dir mem_cov3.vdb -format both -report urgReport3
+Note: Bumping stack limit from 8192 to unlimited Kbytes.
+URG Version X-2025.06                     Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Note-[URG-RDG] Report directory generated
+  Report written to directory urgReport3
+
+./simv -a vcs.log +fsdbfile+wave4.fsdb -cm_dir ./mem_cov4 +ntb_random_seed_automatic +UVM_TESTNAME=cpol1_cpha1_test
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 16 17:45 2026
+NOTE: automatic random seed used: 2172619982
+----------------------------------------------------------------
+UVM-1.1d.Synopsys
+(C) 2007-2013 Mentor Graphics Corporation
+(C) 2007-2013 Cadence Design Systems, Inc.
+(C) 2006-2013 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test cpol1_cpha1_test...
+UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 cpol1_cpha1_test            -     @469
+  envh                       apb_spi_env                 -     @486
+    apb_agent_top            apb_agent_top               -     @613
+      apb_agth[0]            apb_agent                   -     @634
+        drvh                 apb_driver                  -     @787
+          rsp_port           uvm_analysis_port           -     @804
+          seq_item_port      uvm_seq_item_pull_port      -     @795
+        monh                 apb_monitor                 -     @647
+          apb_port           uvm_analysis_port           -     @655
+        seqrh                apb_sequencer               -     @664
+          rsp_export         uvm_analysis_export         -     @672
+          seq_item_export    uvm_seq_item_pull_imp       -     @778
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+    sb[0]                    scoreboard                  -     @499
+      fifo_apbh              uvm_tlm_analysis_fifo #(T)  -     @507
+        analysis_export      uvm_analysis_imp            -     @551
+        get_ap               uvm_analysis_port           -     @542
+        get_peek_export      uvm_get_peek_imp            -     @524
+        put_ap               uvm_analysis_port           -     @533
+        put_export           uvm_put_imp                 -     @515
+      fifo_spih              uvm_tlm_analysis_fifo #(T)  -     @560
+        analysis_export      uvm_analysis_imp            -     @604
+        get_ap               uvm_analysis_port           -     @595
+        get_peek_export      uvm_get_peek_imp            -     @577
+        put_ap               uvm_analysis_port           -     @586
+        put_export           uvm_put_imp                 -     @568
+    spi_agent_top            spi_agent_top               -     @621
+      spi_agth[0]            spi_agent                   -     @825
+        drvh                 spi_driver                  -     @978
+          rsp_port           uvm_analysis_port           -     @995
+          seq_item_port      uvm_seq_item_pull_port      -     @986
+        monh                 spi_monitor                 -     @838
+          spi_port           uvm_analysis_port           -     @846
+        seqrh                spi_sequencer               -     @855
+          rsp_export         uvm_analysis_export         -     @863
+          seq_item_export    uvm_seq_item_pull_imp       -     @969
+          arbitration_queue  array                       0     -
+          lock_queue         array                       0     -
+          num_last_reqs      integral                    32    'd1
+          num_last_rsps      integral                    32    'd1
+--------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1038
+  begin_time                   time       64    30000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq11lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq11lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b0
+  pwdata                       integral   8     'b11101
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1011
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b11101
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 110000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1090
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b0
+  pwdata   integral   8     'b11101
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+-----------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1095
+  begin_time                   time       64    110000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq11lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq11lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b1
+  pwdata                       integral   8     'b0
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1099
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 190000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1103
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b1
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1107
+  begin_time                   time       64    190000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq11lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq11lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b10
+  pwdata                       integral   8     'b1
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1111
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 270000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ---------------------------------
+Name       Type       Size  Value
+---------------------------------
+trans      apb_trans  -     @1115
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b10
+  pwdata   integral   8     'b1
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+---------------------------------
+
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1119
+  begin_time                   time       64    270000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     seq11lsb
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.seq11lsb
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b1
+  pwrite                       integral   1     'b1
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b110111
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1123
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 350000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ ------------------------------------
+Name       Type       Size  Value
+------------------------------------
+trans      apb_trans  -     @1127
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b1
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b110111
+  prdata   integral   8     'b0
+  pready   integral   1     'b0
+  pslverr  integral   1     'b0
+------------------------------------
+
+UVM_INFO ../SPI_agent/spi_driver.sv(76) @ 1010000: uvm_test_top.envh.spi_agent_top.spi_agth[0].drvh [spi_driver] data collected from spi driver
+ ---------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+---------------------------------------------------------------------------------------------------------
+req                            spi_trans  -     @1132
+  begin_time                   time       64    350000
+  depth                        int        32    'd2
+  parent sequence (name)       string     7     miso_sq
+  parent sequence (full name)  string     57    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh.miso_sq
+  sequencer                    string     49    uvm_test_top.envh.spi_agent_top.spi_agth[0].seqrh
+  sclk                         integral   1     'b0
+  ss                           integral   1     'b0
+  mosi                         integral   8     'b0
+  miso                         integral   8     'b11110
+---------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../SPI_agent/spi_monitor.sv(78) @ 1050000: uvm_test_top.envh.spi_agent_top.spi_agth[0].monh [spi_monitor] data collected from spi monitor
+ ---------------------------------
+Name    Type       Size  Value
+---------------------------------
+trans   spi_trans  -     @1017
+  sclk  integral   1     'b0
+  ss    integral   1     'b0
+  mosi  integral   8     'b110111
+  miso  integral   8     'b11110
+---------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(80) @ 1050000: uvm_test_top.envh.sb[0] [SCOREBOARD_APB] This pwdata and mosi are matched
+UVM_INFO ../APB_agent/apb_driver.sv(70) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].drvh [apb_driver] this transaction send to the dut
+ ----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value
+----------------------------------------------------------------------------------------------------------
+req                            apb_trans  -     @1147
+  begin_time                   time       64    2010000
+  depth                        int        32    'd2
+  parent sequence (name)       string     8     read_seq
+  parent sequence (full name)  string     58    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh.read_seq
+  sequencer                    string     49    uvm_test_top.envh.apb_agent_top.apb_agth[0].seqrh
+  presetn                      integral   1     'b0
+  pwrite                       integral   1     'b0
+  psel                         integral   1     'b0
+  penable                      integral   1     'b0
+  paddr                        integral   3     'b101
+  pwdata                       integral   8     'b10101100
+  prdata                       integral   8     'b0
+  pready                       integral   1     'b0
+  pslverr                      integral   1     'b0
+----------------------------------------------------------------------------------------------------------
+
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1137
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b11110
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+-----------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2070000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO ../APB_agent/apb_monitor.sv(69) @ 2070000: uvm_test_top.envh.apb_agent_top.apb_agth[0].monh [apb_monitor] the data collected from apb monitor is
+ -----------------------------------
+Name       Type       Size  Value
+-----------------------------------
+trans      apb_trans  -     @1151
+  presetn  integral   1     'b1
+  pwrite   integral   1     'b0
+  psel     integral   1     'b1
+  penable  integral   1     'b1
+  paddr    integral   3     'b101
+  pwdata   integral   8     'b0
+  prdata   integral   8     'b11110
+  pready   integral   1     'b1
+  pslverr  integral   1     'b1
+-----------------------------------
+
+UVM_INFO ../tb/scoreboard.sv(87) @ 2070000: uvm_test_top.envh.sb[0] [SCOREBOARD_SPI] This prdata and miso are matched
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_objection.svh(1274) @ 2070000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   23
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD_APB]     1
+[SCOREBOARD_SPI]     2
+[TEST_DONE]     1
+[UVMTOP]     1
+[apb_driver]     5
+[apb_monitor]    10
+[spi_driver]     1
+[spi_monitor]     1
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              2070000
+           V C S   S i m u l a t i o n   R e p o r t
+Time: 2070000 ps
+CPU Time:      0.250 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 17:45:33 2026
