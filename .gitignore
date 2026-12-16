@@ -1,0 +1,16 @@
+# Simulation outputs & logs
+*.log
+*.wlf
+*.vcd
+*.fsdb
+*.ucdb
+transcript
+vsim.dbg
+
+# Compiled libraries & tool directories
+work/
+xsim.dir/
+simv*
+csrc/
+*.daidir/
+.simvision/
