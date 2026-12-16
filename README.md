@@ -131,7 +131,7 @@ make clean        # Remove generated simulation, waveform, and coverage files
 - [ ] Integrate **UVM Register Abstraction Layer (RAL)** for register modeling and automated register tests
 - [ ] Add a **Virtual Sequencer** to coordinate APB and SPI sequences cleanly
 - [ ] Add reset, boundary/error (`PSLVERR`), and multi-frame stress scenarios
-- [ ] Add **SystemVerilog Assertions (SVA)** and **Functional Coverage** bins
+- [ ] Add **SystemVerilog Assertions (SVA)** 
 
 ---
 
