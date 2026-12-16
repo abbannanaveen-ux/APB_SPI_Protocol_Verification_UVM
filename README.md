@@ -10,16 +10,13 @@ A modular SystemVerilog and UVM testbench built to verify an APB-interfaced SPI 
 ---
 
 ## 📌 Project Overview
+This repository implements a layered UVM verification environment to validate data transfers and control configuration across an **AMBA APB** slave interface and an **SPI** master/slave interface.
 
-|       Item      |                                   Details                                    |
-|-----------------|------------------------------------------------------------------------------|
-| **DUT**         | APB-to-SPI protocol bridge                                                   |
-| **Protocols**   | APB (control/config bus) + SPI (serial data bus)                             |
-| **Methodology** | UVM (layered agents, sequences, scoreboard, regression flow)                 |
-| **Simulator**   | Synopsys VCS / Verdi (with QuestaSim targets also supported in `Makefile`)    |
-| **Language**    | SystemVerilog, UVM                                                           |
-| **Tests**       | 4 SPI Clock-Mode Tests (`cpol0_cpha0_test` – `cpol1_cpha1_test`)             |
-
+### Key Features (v1.0)
+* **Modular UVM Architecture:** Dedicated APB and SPI agents (`APB_agent`, `SPI_agent`), sequences, environment, and scoreboard.
+* **Self-Checking Scoreboard:** Compares expected APB transactions against observed SPI transfers to flag data mismatches.
+* **Four SPI Clock Mode Tests:** Directed UVM tests covering `CPOL`/`CPHA` Modes 0, 1, 2, and 3 (`cpol0_cpha0_test` through `cpol1_cpha1_test`).
+* **Regression & Coverage Flow:** Automated `Makefile` targets for single tests, full regression (`make regress`), FSDB waveforms (`wave1.fsdb`–`wave4.fsdb`), and `urg` coverage merging.
 ---
 
 ## 🏗️ Testbench Architecture
